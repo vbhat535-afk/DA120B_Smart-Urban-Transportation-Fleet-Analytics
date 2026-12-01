@@ -23,11 +23,12 @@ This project focuses on building a data analytics pipeline to collect, clean, an
 - Microsoft Teams: Workspace created under "DA120B_Smart Urban Transportation & Fleet Analytics" for team discussions and file sharing.
 - GitHub Repository: Set up for version control, project documentation, and code collaboration (with Farhan Sir invited via data-boss).
 - 
-## 6. Project Progress Tracker (Target: 70% by Wednesday)
+## 6. Project Progress Tracker (70% Wednesday Milestone Achieved)
 - [x] **Milestone 1 (15%):** Microsoft Teams & GitHub repository setup, team role assignment, and project blueprint.
-- [ ] **Milestone 2 (15%):** Project execution plan (Gantt chart, activity flow diagram, and course-aligned tech stack).
-- [ ] **Milestone 3 (20%):** Data ingestion and cleaning pipeline (`generate_fleet_data.py` and `clean_data.py`).
-- [ ] **Milestone 4 (20%):** Exploratory Data Analysis (EDA) and ETA prediction logic (`eda_and_eta.py`).
+- [x] **Milestone 2 (15%):** Project execution plan (Gantt chart, activity flow diagram, and course-aligned tech stack).
+- [x] **Milestone 3 (20%):** Data ingestion and cleaning pipeline (`generate_fleet_data.py` and `clean_data.py` — 9,639 valid records processed).
+- [x] **Milestone 4 (20%):** Exploratory Data Analysis (EDA) charts and ETA prediction model (`Smart_Fleet_Analytics.ipynb`).
 - [ ] **Milestone 5 (30% - Post-Wednesday):** Interactive visualization dashboard, cost estimates, and final presentation.
 
-**Current Completion Status:** 15% (In Progress toward 70% Wednesday Milestone)
+**Current Completion Status:** 70% (Wednesday Milestone Completed)
+
